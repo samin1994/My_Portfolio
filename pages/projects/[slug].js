@@ -2,7 +2,7 @@ import Head from "next/head";
 import Image from "next/image";
 import { useRouter } from "next/router";
 import { useState, useEffect } from "react";
-import climate_app from "../../public/img/climate_app.png";
+import ayurvedic_compass from "../../public/img/Ayurveda_compass.png";
 import dr_safdarian from "../../public/img/dermatology_clinic.png";
 
 export default function projectslug() {
@@ -22,14 +22,14 @@ export default function projectslug() {
             // designLink: "https://www.figma.com/file/your-figma-link" // replace with your Figma link or screenshots
         },
         {
-            title: "Climate App Design",
-            description: "For ObsidianPulse, I designed a minimalist, accessible interface in Figma, focusing on intuitive navigation and clear visual hierarchy. I created interactive prototypes to showcase key features while considering accessibility through color contrast and legible typography. This project highlights my skills in Figma design and prototyping, ensuring an engaging, user-friendly experience.",
-            image: climate_app,
+            title: "Ayurvedic Compass Website Design",
+            description: "For Ayurvedic Compass, I collaborated with a teammate on a two-person team to design an MVP focused on making Ayurvedic wellness information more accessible. Using Figma, we developed the application's initial interface and interactive prototypes, focusing on intuitive navigation, clear information presentation, and a simple, user-friendly experience. The project allowed us to explore how digital design can help users discover holistic health concepts and natural approaches to well-being.",
+            image: ayurvedic_compass,
             category: "design",
             skills: ["Figma", "Prototyping"],
-            date: "December 2024",
-            designLink: "https://www.figma.com/design/KjG4r7nzvuKjvHs3nBVYyP/Climate-App?node-id=12-2415&p=f&t=7TT0jy23jiXj6Or2-0",
-            slug: "climate-app-design"
+            date: "Jan 2025",
+            designLink: "https://www.figma.com/design/TJR9WP28MOuGDY45kOEDSy/Ayurvedic-Compass?node-id=261-1927&t=CVSPwrHFBs6nzWRv-0",
+            slug: "ayurvedic-compass-design"
         }
     ]
 
@@ -89,7 +89,7 @@ export default function projectslug() {
                                         <h3>Links</h3>
                                         <h2>
                                             <a target="_blank" rel="noopener noreferrer" href={project.designLink}>
-                                                <u>Figma / Screenshots</u>
+                                                <u>Figma / Wireframes</u>
                                             </a>
                                         </h2>
                                     </>

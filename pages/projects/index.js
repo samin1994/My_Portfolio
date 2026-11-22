@@ -2,7 +2,7 @@ import Head from "next/head";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { GoArrowUpRight } from "react-icons/go";
-import climate_app from "../../public/img/climate_app.png";
+import ayurvedic_compass from "../../public/img/Ayurveda_compass.png";
 import dr_safdarian from "../../public/img/dermatology_clinic.jpeg";
 import Image from "next/image";
 
@@ -18,12 +18,12 @@ export default function projects() {
             slug: "dr-safdarian-clinic"
         },
         {
-            title: "Climate App Design",
+            title: "Ayurvedic Compass Website Design",
             description: "This is a description of project 2",
             link: "https://example.com/project2",
-            image: climate_app,
+            image: ayurvedic_compass,
             category: "design",
-            slug: "climate-app-design"
+            slug: "ayurvedic-compass-design"
         }
     ]
     const [selectedCategory, setSelectedCategory] = useState('all')
